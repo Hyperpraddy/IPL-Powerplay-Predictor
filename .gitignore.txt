@@ -1,0 +1,8 @@
+# Ignore large data files
+*.csv
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environments
+.venv/
