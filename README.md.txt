@@ -21,7 +21,7 @@ The model can predict the final Powerplay score with a Mean Absolute Error (MAE)
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR-USERNAME/IPL-Powerplay-Predictor.git](https://github.com/YOUR-USERNAME/IPL-Powerplay-Predictor.git)
+    git clone [https://github.com/Hyperpraddy/IPL-Powerplay-Predictor.git](https://github.com/Hyperpraddy/IPL-Powerplay-Predictor.git)
     cd IPL-Powerplay-Predictor
     ```
 2.  **Install dependencies:**
